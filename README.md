@@ -56,13 +56,3 @@ Option B — Use MongoDB Atlas (cloud)
 - Copy the connection string (choose the standard connection string if SRV DNS causes issues) and set it as `CNX` in `server/.env`.
 - Then run the same server and client steps above.
 
-If you prefer, I can help you pick and configure Option A (local install) or Option B (Atlas) and update `.env` examples accordingly.
-
-## Deploying for a portfolio
-- Recommended: host client on Vercel/Netlify and server on Railway/Render. Set environment variables in the provider dashboard.
-- For Stripe webhooks, add the deployed `https://<your-server>/webhook` endpoint in Stripe dashboard and copy `STRIPE_WEBHOOK_SECRET` to the server env.
-
-## Notes & next steps
-- Verify all secrets are rotated if they were previously exposed publicly.
-- Consider switching server start script for production to `node server.js` instead of `nodemon`.
-- If you want, I can prepare a small CI-friendly `start:node` script and add deploy instructions for a chosen provider.
