@@ -1,6 +1,4 @@
-# PFE Project
-
-This repository contains a React client and a Node/Express server (with Mongoose) for a small e-commerce demo.
+# "Full-stack e-commerce marketplace built with React, Node.js, Express, MongoDB, and Stripe"
 
 ## Repository layout
 - `client/` — React front-end (Create React App). Core files: `src/App.js`, components under `src/components/`.
